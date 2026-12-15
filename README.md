@@ -2,6 +2,8 @@
 
 Web client for the school parent-teacher communication platform, built to consume [parent-communication-backend](https://github.com/challacharitho-wq/parent-communication-backend).
 
+Live demo: https://parent-communication-frontend.vercel.app
+
 ## Problem it solves
 
 Parents and teachers need separate, clear views for attendance, marks, remarks, and meeting scheduling without digging through raw tables. This frontend connects to the backend API and includes a thin Node server entry so it can run in development and single-container deployments.
@@ -53,10 +55,10 @@ Capture the parent dashboard view and save it as `docs/dashboard.png`.
 
 - Frontend views, routing, and build scripts are present.
 - No automated tests yet.
-- Live demo URL: TODO.
 
 ## What I would build next
 
 - Consolidate on a single lockfile (`pnpm-lock.yaml` or `package-lock.json`) instead of tracking both.
 - Add Playwright smoke tests for login, attendance, and marks views.
+
 
