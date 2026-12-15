@@ -1,4 +1,4 @@
-# parent-communication-frontend
+﻿# parent-communication-frontend
 
 Web client for the school parent-teacher communication platform, built to consume [parent-communication-backend](https://github.com/challacharitho-wq/parent-communication-backend).
 
@@ -53,11 +53,10 @@ Capture the parent dashboard view and save it as `docs/dashboard.png`.
 
 - Frontend views, routing, and build scripts are present.
 - No automated tests yet.
-- Repo contains leftover helper/artifact files (`parent-communication-frontend-main.zip`, `print-all-env.ts`, `test-env.ts`, `clone_helper.ts`) that should be cleaned up once verified unused.
 - Live demo URL: TODO.
 
 ## What I would build next
 
 - Consolidate on a single lockfile (`pnpm-lock.yaml` or `package-lock.json`) instead of tracking both.
-- Remove unused debug scripts (`print-all-env.ts`, `test-env.ts`) and the committed zip archive.
 - Add Playwright smoke tests for login, attendance, and marks views.
+

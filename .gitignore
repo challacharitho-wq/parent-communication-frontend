@@ -31,3 +31,7 @@ backend-src
 .env.local
 .env.development
 .env.production
+# Stray archives and logs
+*.zip
+*.log
+
